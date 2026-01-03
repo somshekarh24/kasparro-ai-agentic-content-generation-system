@@ -1,0 +1,22 @@
+{
+  "page_type": "product",
+  "product_details": {
+    "name": "GlowPure Vitamin C Serum",
+    "concentration": "12% Vitamin C",
+    "skin_type": [
+      "Oily",
+      "Acne-prone"
+    ],
+    "key_ingredients": [
+      "Vitamin C",
+      "Salicylic Acid"
+    ],
+    "benefits": [
+      "Oil control",
+      "Brightening"
+    ],
+    "how_to_use": "Apply 2\u20133 drops in the morning after cleansing",
+    "side_effects": "May cause slight tingling for sensitive skin",
+    "price_inr": 749
+  }
+}

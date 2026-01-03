@@ -1,0 +1,44 @@
+{
+  "page_type": "comparison",
+  "products_compared": [
+    "GlowPure Vitamin C Serum",
+    "GlowBoost Vitamin C Serum"
+  ],
+  "comparison_summary": {
+    "concentration": {
+      "GlowPure Vitamin C Serum": "12% Vitamin C",
+      "GlowBoost Vitamin C Serum": "10% Vitamin C",
+      "insight": "GlowPure Vitamin C Serum offers a higher Vitamin C concentration."
+    },
+    "skin_type": {
+      "GlowPure Vitamin C Serum": "Oily, Acne-prone",
+      "GlowBoost Vitamin C Serum": "Oily, Combination",
+      "insight": "GlowPure Vitamin C Serum offers Oily, Acne-prone, whereas GlowBoost Vitamin C Serum provides Oily, Combination."
+    },
+    "key_ingredients": {
+      "GlowPure Vitamin C Serum": "Vitamin C, Salicylic Acid",
+      "GlowBoost Vitamin C Serum": "Vitamin C, Hyaluronic Acid",
+      "insight": "GlowPure Vitamin C Serum offers Vitamin C, Salicylic Acid, whereas GlowBoost Vitamin C Serum provides Vitamin C, Hyaluronic Acid."
+    },
+    "benefits": {
+      "GlowPure Vitamin C Serum": "Oil control, Brightening",
+      "GlowBoost Vitamin C Serum": "Brightening, Fades dark spots",
+      "insight": "GlowPure Vitamin C Serum offers Oil control, Brightening, whereas GlowBoost Vitamin C Serum provides Brightening, Fades dark spots."
+    },
+    "usage": {
+      "GlowPure Vitamin C Serum": "Apply 2\u20133 drops in the morning after cleansing",
+      "GlowBoost Vitamin C Serum": "Apply 2\u20133 drops in the morning before sunscreen",
+      "insight": "GlowPure Vitamin C Serum offers Apply 2\u20133 drops in the morning after cleansing, whereas GlowBoost Vitamin C Serum provides Apply 2\u20133 drops in the morning before sunscreen."
+    },
+    "side_effects": {
+      "GlowPure Vitamin C Serum": "May cause slight tingling for sensitive skin",
+      "GlowBoost Vitamin C Serum": "Mild tingling for sensitive skin",
+      "insight": "GlowPure Vitamin C Serum offers May cause slight tingling for sensitive skin, whereas GlowBoost Vitamin C Serum provides Mild tingling for sensitive skin."
+    },
+    "price": {
+      "GlowPure Vitamin C Serum": "749",
+      "GlowBoost Vitamin C Serum": "\u20b9699",
+      "insight": "GlowBoost Vitamin C Serum is the more affordable option."
+    }
+  }
+}

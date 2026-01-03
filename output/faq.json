@@ -1,0 +1,31 @@
+{
+  "page_type": "faq",
+  "product_name": "GlowPure Vitamin C Serum",
+  "faqs": [
+    {
+      "category": "Informational",
+      "question": "What is GlowPure Vitamin C Serum?",
+      "answer": "GlowPure Vitamin C Serum is a vitamin-C based skincare serum formulated to oil control, brightening."
+    },
+    {
+      "category": "Ingredients",
+      "question": "What are the key ingredients in GlowPure Vitamin C Serum?",
+      "answer": "The key ingredients are Vitamin C, Salicylic Acid."
+    },
+    {
+      "category": "Usage",
+      "question": "How should GlowPure Vitamin C Serum be used?",
+      "answer": "Apply 2\u20133 drops in the morning after cleansing"
+    },
+    {
+      "category": "Skin Type",
+      "question": "Which skin types can use GlowPure Vitamin C Serum?",
+      "answer": "It is suitable for Oily, Acne-prone skin types."
+    },
+    {
+      "category": "Safety",
+      "question": "Does GlowPure Vitamin C Serum have any side effects?",
+      "answer": "May cause slight tingling for sensitive skin"
+    }
+  ]
+}
